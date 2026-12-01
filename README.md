@@ -53,20 +53,6 @@ An open-source tool that sits on top of Obsidian and connects to Claude for agen
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## STACK
-
-![Python](https://img.shields.io/badge/Python-0b0b0b?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-0b0b0b?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-0b0b0b?style=for-the-badge)
-![Redshift](https://img.shields.io/badge/Redshift-0b0b0b?style=for-the-badge)
-![PySpark](https://img.shields.io/badge/PySpark-0b0b0b?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-0b0b0b?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-0b0b0b?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b0b0b?style=for-the-badge)
-![Claude Code](https://img.shields.io/badge/Claude_Code-0b0b0b?style=for-the-badge)
-
-<img src="assets/divider.svg" width="100%" alt="">
-
 ## CERTIFICATIONS
 
 [![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-ff1f8f?style=for-the-badge&labelColor=0b0b0b)](https://www.credly.com/badges/8c9bd9e1-9a63-49a9-bf30-a6e32e01386f)
