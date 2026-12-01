@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Jordan Pacho. Data engineer and builder." width="100%">
+  <img src="assets/banner.svg" alt="Jordan Pacho. Data engineer. Python, SQL, AWS, Redshift, PySpark, Docker, Git, GitHub Actions, Claude Code." width="100%">
 </p>
 
 <p align="center">
@@ -29,7 +29,13 @@ Lately a lot of that making involves AI. I've been building with Claude Code and
   </tr>
   <tr>
     <td><b>LEARNING</b></td>
-    <td>AI engineering: the agentic software development lifecycle and, most of all, evals, which is how to tell whether a change to an AI tool or workflow actually made it better.</td>
+    <td>
+      <ul>
+        <li>AI engineering</li>
+        <li>The agentic software development lifecycle</li>
+        <li>Evals: testing whether a change to an AI tool or workflow made it better</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -38,26 +44,12 @@ Lately a lot of that making involves AI. I've been building with Claude Code and
 ## FEATURED: CAIRN
 
 <a href="https://github.com/al-jpacho/cairn">
-  <img src="https://raw.githubusercontent.com/al-jpacho/cairn/main/docs/images/screens/08-graph.png" alt="Cairn's note graph view" width="640">
+  <img src="https://raw.githubusercontent.com/al-jpacho/cairn/main/docs/images/screens/file-now.gif" alt="Cairn filing inbox cards into the note graph" width="640">
 </a>
 
 An open-source tool that sits on top of Obsidian and connects to Claude for agentic chat, note taking and note visualisation. Named after the stacked-stone trail markers: each note is a stone, and together they mark the way.
 
 **[See Cairn on GitHub →](https://github.com/al-jpacho/cairn)**
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## STACK
-
-![Python](https://img.shields.io/badge/Python-0b0b0b?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-0b0b0b?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-0b0b0b?style=for-the-badge)
-![Redshift](https://img.shields.io/badge/Redshift-0b0b0b?style=for-the-badge)
-![PySpark](https://img.shields.io/badge/PySpark-0b0b0b?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-0b0b0b?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-0b0b0b?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b0b0b?style=for-the-badge)
-![Claude Code](https://img.shields.io/badge/Claude_Code-0b0b0b?style=for-the-badge)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
