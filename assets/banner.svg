@@ -5,16 +5,16 @@
     </pattern>
     <!-- reflects every 584px, so the pattern repeats every 1168px and the loop is seamless -->
     <linearGradient id="strip" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="584" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#ff1f8f"/>
-      <stop offset="0.35" stop-color="#c77dff"/>
-      <stop offset="0.7" stop-color="#7f8cff"/>
-      <stop offset="1" stop-color="#5ce1e6"/>
+      <stop offset="0" stop-color="#196c2e"/>
+      <stop offset="0.35" stop-color="#2ea043"/>
+      <stop offset="0.7" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#7ee787"/>
     </linearGradient>
     <clipPath id="stripClip"><rect x="16" y="298" width="1168" height="6"/></clipPath>
   </defs>
 
   <style>
-    .cursor { fill: #ff1f8f; }
+    .cursor { fill: #3fb950; }
     /* motion only for people who haven't asked their system to reduce it */
     @media (prefers-reduced-motion: no-preference) {
       .chip   { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }

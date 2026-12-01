@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jordan-pacho"><img src="https://img.shields.io/badge/LinkedIn-0b0b0b?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://medium.com/@aljpacho"><img src="https://img.shields.io/badge/Medium-0b0b0b?style=for-the-badge" alt="Medium"></a>
-  <a href="https://github.com/al-jpacho/cairn"><img src="https://img.shields.io/badge/Cairn-ff1f8f?style=for-the-badge&logoColor=050505&labelColor=ff1f8f" alt="Cairn"></a>
+  <a href="https://github.com/al-jpacho/cairn"><img src="https://img.shields.io/badge/Cairn-238636?style=for-the-badge&logoColor=050505&labelColor=238636" alt="Cairn"></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -55,7 +55,7 @@ An open-source tool that sits on top of Obsidian and connects to Claude for agen
 
 ## CERTIFICATIONS
 
-[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-ff1f8f?style=for-the-badge&labelColor=0b0b0b)](https://www.credly.com/badges/8c9bd9e1-9a63-49a9-bf30-a6e32e01386f)
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-238636?style=for-the-badge&labelColor=0b0b0b)](https://www.credly.com/badges/8c9bd9e1-9a63-49a9-bf30-a6e32e01386f)
 ![AWS AI Practitioner, in progress](https://img.shields.io/badge/In_progress-AWS_AI_Practitioner-3a3a3a?style=for-the-badge&labelColor=0b0b0b)
 ![AWS Solutions Architect Associate, in progress](https://img.shields.io/badge/In_progress-AWS_Solutions_Architect-3a3a3a?style=for-the-badge&labelColor=0b0b0b)
 
