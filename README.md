@@ -1,62 +1,61 @@
-# Hi there, I'm Jordan! 🧙🏼‍♂️
+<p align="center">
+  <img src="assets/banner.svg" alt="Jordan Pacho. Data engineer and builder." width="100%">
+</p>
 
-<img align="right" src="https://github.com/al-jpacho/al-jpacho/blob/main/assets/coding.gif" width="250"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jordan-pacho"><img src="https://img.shields.io/badge/LinkedIn-0b0b0b?style=for-the-badge&logo=linkedin&logoColor=f2f0ec" alt="LinkedIn"></a>
+  <a href="https://medium.com/@aljpacho"><img src="https://img.shields.io/badge/Medium-0b0b0b?style=for-the-badge&logo=medium&logoColor=f2f0ec" alt="Medium"></a>
+  <a href="https://github.com/al-jpacho/cairn"><img src="https://img.shields.io/badge/Cairn-ff1f8f?style=for-the-badge&logoColor=050505&labelColor=ff1f8f" alt="Cairn"></a>
+</p>
 
-🛠️ **Data Engineer | Python Enthusiast | Cloud Practitioner**  
+<img src="assets/divider.svg" width="100%" alt="">
 
-With **3 years** of experience in **data engineering**, I specialise in:  
-**Building data pipelines**  
-**Developing Python automations**  
-**Creating insightful dashboards**  
+## HELLO
 
-📍 Currently working at **Mental Health Innovations**  
+I'm Jordan, a data engineer in London. I build the pipelines, automations and dashboards that turn raw data into something people can use, and I'm happiest when I'm making something.
 
-### ✍️ Medium Blog
+Lately a lot of that making involves AI. I've been building with Claude Code and learning AI engineering as I go.
 
-[![Medium](https://img.shields.io/badge/Medium-Jordan%20Pacho-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aljpacho)
+## RIGHT NOW
 
-I occasionally write about data engineering, programming, and the lessons I’ve learned transitioning into tech — from building scalable pipelines and automations to navigating the cloud and growing as an engineer.
+| | |
+|---|---|
+| **WORKING** | Data engineer at **Mental Health Innovations**, working in Python, SQL and AWS: data pipelines, reporting automations and dashboards. |
+| **BUILDING** | Tools for working with AI: Claude Code skills and plugins, agent workflows, and **[Cairn](https://github.com/al-jpacho/cairn)**. |
+| **LEARNING** | AI engineering. How to design agent workflows and, most of all, how to tell whether an AI tool is really better than a good prompt. |
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 🛠 Tech Stack
-  
-### 💻 Programming Languages  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
+## FEATURED: CAIRN
 
-### ☁️ Cloud & Data Platforms  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-### 🗄️ Databases  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redshift](https://img.shields.io/badge/AWS%20Redshift-8C4FCF?style=for-the-badge&logo=amazonredshift&logoColor=white)
-
-### 🔧 Tools & DevOps  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-  
-<div align="center">
-
-<a href="https://github.com/al-jpacho/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats-gamma-woad-95.vercel.app/api?username=al-jpacho&show_icons=true&theme=tokyonight&count_private=true" />
-</a>
-<a href="https://github.com/al-jpacho">
-  <img height=200 align="center" src="https://github-readme-stats-gamma-woad-95.vercel.app/api/top-langs/?username=al-jpacho&layout=compact&theme=tokyonight&count_private=true&langs_count=8&card_width=320" />
+<a href="https://github.com/al-jpacho/cairn">
+  <img src="https://raw.githubusercontent.com/al-jpacho/cairn/main/docs/images/screens/08-graph.png" alt="Cairn's note graph view" width="640">
 </a>
 
-</div>
+An open-source tool that sits on top of Obsidian and connects to Claude for agentic chat, note taking and note visualisation. Named after the stacked-stone trail markers: each note is a stone, and together they mark the way.
 
+**[See Cairn on GitHub →](https://github.com/al-jpacho/cairn)**
 
----
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 📬 Connect with Me
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jordan%20Pacho-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordan-pacho)  
-[![GitHub](https://img.shields.io/badge/GitHub-Jordan%20Pacho-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/al-jpacho)
+## STACK
 
+![Python](https://img.shields.io/badge/Python-0b0b0b?style=for-the-badge&logo=python&logoColor=f2f0ec)
+![SQL](https://img.shields.io/badge/SQL-0b0b0b?style=for-the-badge&logo=postgresql&logoColor=f2f0ec)
+![AWS](https://img.shields.io/badge/AWS-0b0b0b?style=for-the-badge&logo=amazonaws&logoColor=f2f0ec)
+![Redshift](https://img.shields.io/badge/Redshift-0b0b0b?style=for-the-badge&logo=amazonredshift&logoColor=f2f0ec)
+![PySpark](https://img.shields.io/badge/PySpark-0b0b0b?style=for-the-badge&logo=apachespark&logoColor=f2f0ec)
+![Docker](https://img.shields.io/badge/Docker-0b0b0b?style=for-the-badge&logo=docker&logoColor=f2f0ec)
+![Git](https://img.shields.io/badge/Git-0b0b0b?style=for-the-badge&logo=git&logoColor=f2f0ec)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b0b0b?style=for-the-badge&logo=githubactions&logoColor=f2f0ec)
+![Claude Code](https://img.shields.io/badge/Claude_Code-0b0b0b?style=for-the-badge&logo=anthropic&logoColor=f2f0ec)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## WRITING
+
+I occasionally write on [Medium](https://medium.com/@aljpacho) about data engineering, programming and the lessons from moving into tech.
+
+## SAY HI
+
+[LinkedIn](https://www.linkedin.com/in/jordan-pacho) · [Medium](https://medium.com/@aljpacho) · [GitHub](https://github.com/al-jpacho)
