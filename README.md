@@ -21,8 +21,8 @@ Lately a lot of that making involves AI. I've been building with Claude Code and
 | | |
 |---|---|
 | **WORKING** | Data engineer at **Mental Health Innovations**, working in Python, SQL and AWS: data pipelines, reporting automations and dashboards. |
-| **BUILDING** | Tools for working with AI: Claude Code skills and plugins, agent workflows, and **[Cairn](https://github.com/al-jpacho/cairn)**. |
-| **LEARNING** | AI engineering. How to design agent workflows and, most of all, how to tell whether an AI tool is really better than a good prompt. |
+| **BUILDING** | Tools for working with AI: Claude Code skills and plugins, agent workflows, and **[Cairn](https://github.com/al-jpacho/cairn)**. I'm also building an agent-driven software workflow, where Claude Code agents take a ticket through spec, build, checks and review to a pull request that a person approves. |
+| **LEARNING** | AI engineering: the agentic software development lifecycle and, most of all, evals, which is how to tell whether a change to an AI tool or workflow actually made it better. |
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -49,6 +49,14 @@ An open-source tool that sits on top of Obsidian and connects to Claude for agen
 ![Git](https://img.shields.io/badge/Git-0b0b0b?style=for-the-badge&logo=git&logoColor=f2f0ec)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b0b0b?style=for-the-badge&logo=githubactions&logoColor=f2f0ec)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-0b0b0b?style=for-the-badge&logo=anthropic&logoColor=f2f0ec)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## CERTIFICATIONS
+
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-ff1f8f?style=for-the-badge&logo=amazonaws&logoColor=f2f0ec&labelColor=0b0b0b)](https://www.credly.com/badges/8c9bd9e1-9a63-49a9-bf30-a6e32e01386f)
+![AWS AI Practitioner, in progress](https://img.shields.io/badge/In_progress-AWS_AI_Practitioner-3a3a3a?style=for-the-badge&logo=amazonaws&logoColor=f2f0ec&labelColor=0b0b0b)
+![AWS Solutions Architect Associate, in progress](https://img.shields.io/badge/In_progress-AWS_Solutions_Architect-3a3a3a?style=for-the-badge&logo=amazonaws&logoColor=f2f0ec&labelColor=0b0b0b)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
